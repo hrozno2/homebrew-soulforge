@@ -1,9 +1,9 @@
 cask "soulforge" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.29.0"
-  sha256 arm:   "784e6b8ecf98047da0010a2c2b496acb671be78cdaece79478757352047e2677",
-         intel: "9172cb3e4867fdc87a72833740434b9a5fd6a73aa3cdfc27ed64fb9b6407fb3a"
+  version "0.30.0"
+  sha256 arm:   "4fe0960b9bd0f51c4bc4447ab0b09052eaa9df36e728b69fe6b1dae4846cdf1a",
+         intel: "7bde77242a9a9412eeded40fc6bc2ff3e07b22b8bc0e707edac69c5247e1527d"
 
   url "https://github.com/hrozno2/SoulForge/releases/download/v#{version}/SoulForge_#{version}_#{arch}.dmg"
   name "Soul Forge"
